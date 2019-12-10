@@ -18,3 +18,4 @@ Features are structures formed by cells within images. Crypts are a classic exam
 
 ### Example: Annotating Colonic Crypts
 First, an image is loaded into Fiji then Cell Counter. Markers are named, first cells and origins (0). Here, I'm using a confocal z-stack, and have chosen a slice that has several crypts that extend from  a visible submucosal layer up to the lumen. 
+[[https://github.com/twheele3/ccproc/blob/master/img/CellCounterIntro/1-Unmarked.png|alt=UnmarkedImage]]

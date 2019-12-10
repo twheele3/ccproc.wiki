@@ -17,5 +17,16 @@ Features are structures formed by cells within images. Crypts are a classic exam
 2) Only cells of interest are marked. Crypt cross-sections tend to be very convoluted, with many different types of cells. A key part of feature detection is cutting down on noise that may confuse feature detection algorithms. Additionally, cells can be chosen to be included or excluded from feature detection based on whether they're marked with certain markers (ie, you can mark mesenchymal cells as well and exclude them from crypt vectorization based on their expression of characteristic markers).
 
 ### Example: Annotating Colonic Crypts
-First, an image is loaded into Fiji then Cell Counter. Markers are named, first cells and origins (0). Here, I'm using a confocal z-stack, and have chosen a slice that has several crypts that extend from  a visible submucosal layer up to the lumen. 
+First, an image is loaded into Fiji then initialized in Cell Counter. Markers are named, first cells and origins (0). Here, I'm using a confocal z-stack, and have chosen a slice that has several crypts that extend from a visible submucosal layer up to the lumen. 
 [[https://github.com/twheele3/ccproc/blob/master/img/CellCounterIntro/1-Unmarked.png|alt=UnmarkedImage]]
+
+Next, I isolate the DAPI channel in greyscale, marking each nucleus along each complete crypt up to the crypt cuff. In some cases, I looked in adjacent Z-slices to confirm the presence of cells.
+[[https://github.com/twheele3/ccproc/blob/master/img/CellCounterIntro/2-Nuclei.png|alt=NucleiMarked]]
+
+After nuclei are marked, I also mark the origin or position 0 of each crypt.
+[[https://github.com/twheele3/ccproc/blob/master/img/CellCounterIntro/3-Origins.png|alt=OriginsMarked]]
+
+Finally, I look through other channels (not shown) and mark cells that express other markers. Cells may express several markers of interest.
+[[https://github.com/twheele3/ccproc/blob/master/img/CellCounterIntro/4-Other.png|alt=AllMarked]]
+
+Once the image has been completely annotated, I Save Markers to a directory for the XML files, then close the Counter Window. The next image can be Initialized with the named counters still in place, allowing for sequential annotation of identically-stained images.

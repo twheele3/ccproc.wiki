@@ -12,7 +12,7 @@ Data can be accessed by calling the ccdb object's 'cells' table. A column is pre
 ```r
 head(ccdb$cells)
 ```
-  |       X|        Y|  Z|                     Image| Index|  Dll4| Lgr5-EGFP|Reg4-dsRed
+ -|       X|        Y|  Z|                     Image| Index|  Dll4| Lgr5-EGFP|Reg4-dsRed
 ---:|---:|---:|---:|---:|---:|---:|---:|---:|---:
 1| 23.10966| 189.4384| 11| TW21-26 IHC005 Dll4 5.czi|     1|  TRUE|     FALSE|      FALSE
 2| 32.84004| 190.3506| 11| TW21-26 IHC005 Dll4 5.czi|     2| FALSE|     FALSE|      FALSE

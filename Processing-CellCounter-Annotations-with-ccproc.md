@@ -30,5 +30,4 @@ Finally, to ensure that your files processed the way you expect, you may wish to
 ccdb$plot_debug( images  = names(ccdb$CCFiles),
                  savedir = "./debug_images" )
 ```
-```
 [[https://github.com/twheele3/ccproc/blob/master/img/ccproc_processing/debug_plot_ex.png|alt=debugplot]]

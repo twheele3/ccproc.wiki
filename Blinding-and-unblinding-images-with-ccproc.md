@@ -1,16 +1,17 @@
 #### Blinding images for annotation
 When conducting an experiment, it may help reduce bias to blind your data. This can occur at several points, from blinding slides when preparing to image, to blinding images themselves to remove clustering bias (such as wanting to see a pattern emerge in images from slide "A" vs slide "B"). To this end I've added some simple blinding tools to ccproc to help with making this task more simple. 
 
-The `blind_files()` function is a standalone function that looks into a source directory and creates blinded versions of each, along with a key file. By default, this function will name files by a tag combined with a timestamp (to render it unique) and a randomized number. For instance, a blinded filename may look like `"BLIND-1576091079-13.png"`. This function also lets you set a title header to give experimental context (default `title_header = "BLIND"), an output folder (default `output_dir = NA`), or lets you overwrite names in-place if your original images are disposable (default `overwrite_names = FALSE`).
+The `blind_files()` function is a standalone function that looks into a source directory and creates blinded versions of each, along with a key file. By default, this function will name files by a tag combined with a timestamp (to render it unique) and a randomized number. For instance, a blinded filename may look like `"BLIND-1576091079-13.png"`. This function also lets you set a title header to give experimental context (default `title_header = "BLIND"`), an output folder (default `output_dir = NA`), or lets you overwrite names in-place if your original images are disposable (default `overwrite_names = FALSE`).
 
 Let's say that I have a set of Lrig1-stained images, and want to know which protein pattern to watch out for when annotating. I can blind these images for scoring as such:
 ```r
 blind_files( source_dir = "./Lrig1 Images",
              output_dir = "./Images for scoring",
              title_header = "Lrig1")
-"Files in "./Lrig1 Images" have been blinded to Lrig1-1576092544-## in "./Images for scoring".
+"Files in "./Lrig1 Images" have been blinded to Lrig1-1576092544-## in "./Images for scoring"."
+"Blinding key path: "./Images for scoring/Lrig1-1576092544 Blinding Key.csv""
 ```
-This has also generated a key in the output folder, `"./Images for scoring/Lrig1-1576092544 Blinding Key.csv"`. This will be used later to unblind the images in a ccproc ccdb, after [annotating images](../wiki/Image-Annotation-With-Cell-Counter) and [loading them into a ccdb](../wiki/Processing-CellCounter-Annotations-with-ccproc).
+Note that the confirmation message also outputs the path for the blinding key, `"./Images for scoring/Lrig1-1576092544 Blinding Key.csv"`. Copy this to a convenient location, as this will be used later to unblind the images after [annotating them](../wiki/Image-Annotation-With-Cell-Counter) and [loading them into a ccdb](../wiki/Processing-CellCounter-Annotations-with-ccproc).
 ```r
 head(ccdb$cells)
 ```

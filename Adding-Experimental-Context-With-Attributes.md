@@ -15,7 +15,7 @@ head(ccdb$cells)
 5   |.  .  .| TW28-19 IHC005 Dll4 1.czi|.  .  .
 6   |.  .  .| TW28-19 IHC005 Dll4 1.czi|.  .  .
 
-In the above data, I've included some info on which samples and experimental sets each image is taken from (such as TW21, and IHC005). It would be handy to extract my sample info from this string into a neatly factored column to cross-compare data between samples instead of images. This is where the `tag_attributes()` function comes in. This function lets you specify a Regex rule to extract some pattern from a string column into a new attribute column. For instance, below I've specified a rule to pull out a TW## pattern (my sample label) to a new Sample column:
+In the above data, I've included some info on which samples and experimental sets each image is taken from (such as TW21, and IHC005). It would be handy to extract my sample info from this string into a neatly factored column to cross-compare data between samples instead of images. This is where the `tag_attributes()` function comes in. This function lets you specify a [Regex rule](https://regexr.com/ "RegExr: Learn, Build, & Test RegEx") to extract some pattern from a string column into a new attribute column. For instance, below I've specified a rule to pull out a TW## pattern (my sample label) to a new Sample column:
 ```r
 ccdb$tag_attribute( Regex     = "(TW[0-9]{2})", 
                     attribute = "Sample"      )

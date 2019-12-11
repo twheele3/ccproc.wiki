@@ -58,3 +58,5 @@ head(ccdb$cells)
 4   |.  .  .|  TW28|   F|        58|Reg4-RFP
 5   |.  .  .|  TW28|   F|        58|Reg4-RFP
 6   |.  .  .|  TW28|   F|        58|Reg4-RFP
+
+Like with `tag_attributes`, this adds a rule to automatically parse any further files added to the ccdb. You may additionally add a `whichcells = ` argument, formatted as per the [which_cells](../wiki/which_cells) function to apply this rule only to specified subsets of cells. From here, you may wish to learn about using this function to [unblind images](../wiki/Blinding_And_Unblinding_Images_With_ccproc).  

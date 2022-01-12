@@ -2,7 +2,7 @@ Welcome to the ccproc wiki!
 
 ### Table of contents
 ### 1) [Introduction](../wiki/Introduction)
-### 2) How to use ccproc
+### 2) How to use CryptCount
 * [Image Annotation With Cell Counter](../wiki/Image-Annotation-With-Cell-Counter)
 * [Processing CellCounter Annotations with CryptCount](../wiki/Processing-CellCounter-Annotations-with-ccproc)
 * [Adding Experimental Context With Attributes](../wiki/Adding-Experimental-Context-With-Attributes)

@@ -1,5 +1,5 @@
 #### Information
-Adds attribute to ccdb$cells dataframe based on a key. May be used to unblind images with a blinding key, or add experimental details for further processing.
+Adds attribute to ccdb$cells dataframe based on a key. May be used to unblind images with a blinding key, or add experimental details for further processing. Functions in-place.
 
 #### Usage
 `CellCounterDB$add_attributes_with_key( key_attribute, keydb, key_column)`

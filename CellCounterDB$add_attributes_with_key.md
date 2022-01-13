@@ -13,13 +13,13 @@ Adds attribute to ccdb$cells dataframe based on a key. May be used to unblind im
 
 #### Examples
 ```r
-CellCounterDB$add_attributes_with_key( key_attribute = "Image",
+ccdb$add_attributes_with_key( key_attribute = "Image",
                                        keydb = "./BlindingKey.csv",
                                        key_column = "key" )
 ```
 
 ```r
-CellCounterDB$add_attributes_with_key( key_attribute = "Sample",
+ccdb$add_attributes_with_key( key_attribute = "Sample",
                                        keydb = "./TreatmentKey.csv",
                                        key_column = "Sample" )
 ```

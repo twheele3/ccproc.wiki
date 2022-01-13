@@ -17,7 +17,9 @@ aggregate_by_feature extracts aggregated count and fractional data from the ccdb
 `df` A dataframe of aggregated results based on arguments.
 
 #### Example
+```r
 df <- ccdb$aggregate_by_feature( measure.by = "Marker1",
                                  group.by = c("Treatment","Sample","Crypt"), 
                                  whichcells = list("Experiment" = c("Experiment1")),
                                  melt.data = TRUE)
+```

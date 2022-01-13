@@ -23,5 +23,7 @@ v <- ccdb$which_cells( listconditions = list( "Experiment" = "Experiment1",
 v <- ccdb$which_cells( listconditions = list( "Experiment" = c("Experiment1","Experiment2"),
                                               "Marker1" = c(TRUE,FALSE),
                                               "Position.Crypt.Abs" = 0:20)
-# Returns all rows for cells in either Experiment1 or Experiment2, in which Marker1 was TRUE or FALSE (ie not NA, or not measured), and only from cells that are in crypt positions 0 to 20. 
+# Returns all rows for cells in either Experiment1 or Experiment2, 
+# in which Marker1 was TRUE or FALSE (ie not NA, or not measured), 
+# and only from cells that are in crypt positions 0 to 20. 
 ```

@@ -9,4 +9,8 @@ Welcome to the ccproc wiki!
 * [Blinding And Unblinding Images With CryptCount](../wiki/Blinding-and-unblinding-images-with-ccproc)
 * [Working with subsets of data in a CryptCount database (ccdb)](../wiki/Working-with-subsets-of-data-in-a-ccdb)
 * [Aggregating data by factors](../wiki/Aggregating-data-by-factors)
-### Function documentation (pending)
+### Function documentation 
+* [CellCounterDB object initialization](../wiki/CellCounterDB-object-initialization)
+* [CellCounterDB$processFeatures](../wiki/CellCounterDB$processFeatures)
+* [CellCounterDB$add_attributes_with_key](../wiki/CellCounterDB$add_attributes_with_key)
+* [CellCounterDB$tag_attribute](../wiki/CellCounterDB$tag_attribute)

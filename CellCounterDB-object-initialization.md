@@ -6,7 +6,9 @@ Usage
 ```ccdb <- CellCounterDB$new(filelist, duplicate_radius)```
 
 Arguments
+
 ```filelist``` A list or vector of strings containing directory and filename of CellCounter XML files to be parsed.
+
 ```duplicate_radius``` An integer value for pixels to specify a radius to merge duplicate cells.
 
 Example

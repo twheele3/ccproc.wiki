@@ -12,10 +12,10 @@ Welcome to the ccproc wiki!
 ### Function documentation 
 * [CellCounterDB object initialization](../wiki/CellCounterDB-object-initialization)
 * [CellCounterDB$processFeatures](../wiki/CellCounterDB$processFeatures)
-* [CellCounterDB$plot_debug] (../wiki/CellCounterDB$plot_debug)
+* [CellCounterDB$plot_debug](../wiki/CellCounterDB$plot_debug)
 * [CellCounterDB$add_attributes_with_key](../wiki/CellCounterDB$add_attributes_with_key)
 * [CellCounterDB$tag_attribute](../wiki/CellCounterDB$tag_attribute)
 * [CellCounterDB$whichcells](../wiki/CellCounterDB$which_cells)
 * [CellCounterDB$aggregate_by_feature](../wiki/CellCounterDB$aggregate_by_feature)
 * [CellCounterDB$aggregate_by_features](../wiki/CellCounterDB$aggregate_by_features)
-* [blind_files](./wiki/blind_files)
+* [blind_files](../wiki/blind_files)

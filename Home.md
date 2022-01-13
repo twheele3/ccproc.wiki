@@ -17,3 +17,4 @@ Welcome to the ccproc wiki!
 * [CellCounterDB$whichcells](./wiki/CellCounterDB$which_cells)
 * [CellCounterDB$aggregate_by_feature](./wiki/CellCounterDB$aggregate_by_feature)
 * [CellCounterDB$aggregate_by_features](./wiki/CellCounterDB$aggregate_by_features)
+* [blind_files](./wiki/blind_files)

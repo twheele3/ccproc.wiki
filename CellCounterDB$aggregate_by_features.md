@@ -9,7 +9,7 @@ aggregate_by_features extracts aggregated count and fractional data from the ccd
 
 `group.by` Vector of strings identifying columns in ccdb$cells to separate counts by experimental grouping. Grouping should be in nested order of experimental grouping from broadest to most specific.
 
-`whichcells` List of strings acting as a dictionary to create a data subset. See [CellCounterDB$whichcells](./wiki/CellCounterDB$which_cells) for formatting.
+`whichcells` List of strings acting as a dictionary to create a data subset. See [CellCounterDB$whichcells](../wiki/CellCounterDB$which_cells) for formatting.
 
 `melt.data` Boolean specifying whether to melt `measure.by` data to a generic format.
 
